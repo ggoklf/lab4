@@ -1,4 +1,4 @@
-#
+
 name: Idempotent Mattermost Migration & Upgrade
 
 on:
